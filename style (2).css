@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: bisque;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    width: 30%;
+    height: 450px;
+    background-color: rgb(116, 115, 115);
+    border-radius: 10px;
+    margin: 150px auto;
+}
+
+h1{
+    color: white;
+    border-bottom: 1px solid white;
+    padding: 10px;
+    letter-spacing: 3px;
+}
+
+.messages{
+    width: 90%;
+    height: 250px;
+    background-color: white;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.mess{
+    list-style: none;
+    padding: 7px;
+    border-bottom: 1px dotted rgb(181, 178, 178);
+}
+
+.formulaire{
+    text-align: center;
+}
+
+input[type="text"]{
+    width: 43%;
+    height: 30px;
+    border-radius: 5px;
+    padding-left: 5px;
+    font-size: 20px;
+}
+
+input[type="text"]:focus{
+    background-color: rgb(199, 200, 200);
+}
+
+input[type="submit"]{
+    width: 90%;
+    height: 30px;
+    border-radius: 5px;
+    background-color: rgb(241, 97, 97);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
